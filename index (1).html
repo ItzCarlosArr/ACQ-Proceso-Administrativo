@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ajustes y Calibración Querétaro (ACQ) · Ejercicio académico de Proceso Administrativo</title>
+<meta name="claude:search" content="Sitio académico de una microempresa ficticia de calibración y metrología dimensional en sitio en Querétaro. Presenta generalidades, planeación, organización, dirección, control y gestión del capital humano, con organigrama, pasos del servicio y calculadora de indicadores. Estilo industrial en grafito y amarillo.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#edf2ee;--panel:#fff;--ink:#14231b;--mute:#4f6358;--steel:#1f4d3a;--acc:#78be20;--acc-ink:#14231b;--line:#c5d3c8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a14;--panel:#17261d;--ink:#e6f0ea;--mute:#a8c4b2;--steel:#0b1f15;--line:#2f4a3a}}
+:root[data-theme="dark"]{--bg:#0f1a14;--panel:#17261d;--ink:#e6f0ea;--mute:#a8c4b2;--steel:#0b1f15;--line:#2f4a3a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",Impact,sans-serif;line-height:1.1;margin:0 0 .5em;letter-spacing:.01em}
+h1{font-size:clamp(2.2rem,7vw,4rem)}h2{font-size:2rem}h3{font-size:1.3rem}
+.aviso{background:var(--acc);color:var(--acc-ink);padding:10px 16px;font-size:.9rem;font-weight:600;text-align:center}
+header{background:var(--steel);color:#fff;position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+nav{display:flex;gap:2px;overflow-x:auto;padding:0 8px;max-width:1100px;margin:auto;align-items:center}
+nav .brand{display:flex;align-items:center;gap:8px;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:1.3rem;padding:8px 12px 8px 4px}
+nav button{background:none;border:0;color:#d2e4d8;font:inherit;font-size:.92rem;padding:14px 12px;cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent}
+nav button[aria-current=true]{color:#fff;border-bottom-color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+main{max-width:1100px;margin:auto;padding:28px 16px 60px}
+.hero{background:var(--steel);color:#fff;border-radius:6px;padding:clamp(24px,5vw,56px)}
+.hero p{max-width:62ch;color:#d8e8de}
+.btn{display:inline-block;background:var(--acc);color:var(--acc-ink);border:0;padding:10px 18px;font:600 1rem inherit;border-radius:4px;cursor:pointer;margin:4px 8px 4px 0}
+.btn.sec{background:transparent;color:#fff;border:1px solid #9bb8a6}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.card p,.card ul{margin:.3em 0;color:var(--mute);font-size:.95rem}
+.card ul{padding-left:1.1em}
+.sec-h{border-left:6px solid var(--acc);padding-left:12px;margin:36px 0 16px}
+.sec-h p{margin:0;color:var(--mute)}
+details{background:var(--panel);border:1px solid var(--line);border-radius:6px;margin:8px 0}
+summary{cursor:pointer;padding:12px 16px;font-weight:600}
+details>div{padding:0 16px 14px;color:var(--mute);font-size:.95rem}
+table{border-collapse:collapse;width:100%;font-size:.92rem;background:var(--panel)}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--steel);color:#fff}
+.sc{overflow-x:auto}
+.org,.org ul{list-style:none;margin:0;padding:0}
+.org{display:flex;justify-content:center;overflow-x:auto;padding:10px 0}
+.org ul{display:flex;gap:10px;justify-content:center;padding-top:18px}
+.org li{text-align:center;position:relative;padding:18px 4px 0}
+.org>li{padding-top:0}
+.org li>span{display:inline-block;background:var(--panel);border:1px solid var(--steel);border-left:5px solid var(--acc);padding:6px 10px;font-size:.82rem;font-weight:500;min-width:110px}
+.org li::before{content:"";position:absolute;top:0;left:50%;height:18px;border-left:1px solid var(--mute)}
+.org>li::before{display:none}
+.steps{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.steps button{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:8px 12px;cursor:pointer;font:inherit;font-size:.88rem}
+.steps button[aria-pressed=true]{background:var(--steel);color:#fff;border-color:var(--steel)}
+.out{background:var(--panel);border:1px dashed var(--mute);border-radius:6px;padding:14px 16px;min-height:80px}
+.tags span{display:inline-block;background:var(--bg);border:1px solid var(--line);border-radius:3px;padding:1px 8px;margin:2px;font-size:.8rem}
+.calc input{width:100%;padding:8px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);font:inherit}
+.calc label{display:block;font-size:.85rem;color:var(--mute);margin-top:8px}
+.big{font:700 2.4rem "Barlow Condensed",sans-serif}
+footer{background:var(--steel);color:#bcd3c4;padding:22px 16px;font-size:.85rem;text-align:center}
+@media (prefers-reduced-motion:no-preference){.view{animation:f .25s}@keyframes f{from{opacity:0}to{opacity:1}}}
+</style>
+</head>
+<body>
+<div class="aviso" role="note">Ejercicio didáctico para la asignatura de PROCESO ADMINISTRATIVO de la carrera de ING. MECÁNICA. Sin fines comerciales ni operativos, solo académicos. Empresa ficticia, inspirada en el giro de On Site Calibration.</div>
+<header><nav id="nav" aria-label="Secciones">
+<span class="brand"><svg width="28" height="28" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14" fill="none" stroke="#78be20" stroke-width="3" stroke-dasharray="1.5 3.4"/><circle cx="20" cy="20" r="10" fill="none" stroke="#fff" stroke-width="1.5"/><path d="M20 20 L27 12" stroke="#78be20" stroke-width="2.5" stroke-linecap="round"/><circle cx="20" cy="20" r="2.5" fill="#fff"/></svg>ACQ</span>
+</nav></header>
+<main id="main"></main>
+<footer>Proyecto final · Proceso Administrativo · Ing. Mecánica · Diciembre 2026<br>Alumno: Carlos Abner Salinas Arredondo · Matrícula: 26140191 · Docente: Maria Citlali Ruiz Porras · Instituto Tecnológico de Querétaro<br>Página de uso gratuito con fines académicos. El reclutamiento se basa en el procedimiento ITQ-AD-PO-003 del ITQ.</footer>
+
+<template id="t-inicio"><section>
+<div class="hero"><h1>Ajustes y Calibración Querétaro</h1>
+<p><b>“Tu medición, bajo control.”</b></p>
+<p>Diseño organizacional de ACQ, una microempresa metalmecánica de calibración y metrología dimensional en sitio, presentado con las etapas del proceso administrativo: planeación, organización, dirección, control y gestión del capital humano.</p>
+<button class="btn" data-go="generalidades">Conocer la empresa</button><button class="btn sec" data-go="capital">Ver reclutamiento y vacante</button></div>
+<div class="sec-h"><h2>Recorrido del proyecto</h2></div>
+<div class="grid">
+<div class="card"><h3>Generalidades</h3><p>Misión, visión, valores, situación legal, ubicación, mercado y entorno.</p><button class="btn" data-go="generalidades">Abrir</button></div>
+<div class="card"><h3>Planeación</h3><p>Objetivos, procedimientos, políticas y planes estratégico, táctico y operativo.</p><button class="btn" data-go="planeacion">Abrir</button></div>
+<div class="card"><h3>Organización</h3><p>Organigrama, áreas, empleos, laboratorio, equipo y procedimiento del servicio.</p><button class="btn" data-go="organizacion">Abrir</button></div>
+<div class="card"><h3>Dirección</h3><p>Currículo del gerente, motivación, comunicación y liderazgo.</p><button class="btn" data-go="direccion">Abrir</button></div>
+<div class="card"><h3>Control</h3><p>Indicadores, técnicas de control y calculadora.</p><button class="btn" data-go="control">Abrir</button></div>
+<div class="card"><h3>Capital humano</h3><p>Reclutamiento, capacitación, puestos, perfiles y vacante.</p><button class="btn" data-go="capital">Abrir</button></div>
+</div>
+<div class="card" style="margin-top:18px"><h3>Nota metodológica</h3><p>ACQ toma como empresa de referencia a On Site Calibration, S.A. de C.V. (calibración en sitio, acreditada ante la EMA) y se apoya en el procedimiento de reclutamiento ITQ-AD-PO-003 (ISO 9001:2015, 7.2). Logotipo, eslogan, personas y cifras de ACQ son propuestos por el alumno para fines didácticos.</p></div>
+</section></template>
+
+<template id="t-generalidades"><section>
+<div class="sec-h"><h2>Generalidades de la empresa</h2></div>
+<div class="grid">
+<div class="card"><h3>Misión</h3><p>Calibrar y verificar instrumentos y equipos de medición dimensional en las instalaciones del cliente, con trazabilidad, baja incertidumbre y atención oportuna, para que la industria queretana mida con confianza.</p></div>
+<div class="card"><h3>Visión</h3><p>Ser en 2031 el laboratorio de calibración en sitio de referencia para la industria metalmecánica del Bajío, con acreditación EMA e ISO/IEC 17025.</p></div>
+<div class="card"><h3>Valores</h3><div class="tags"><span>Exactitud</span><span>Trazabilidad</span><span>Integridad</span><span>Servicio</span><span>Seguridad</span></div></div>
+<div class="card"><h3>Datos generales</h3><ul><li>Nombre: Ajustes y Calibración Querétaro (ACQ)</li><li>Razón social: Ajustes y Calibración Querétaro, S. de R.L. de C.V.</li><li>Giro: metalmecánico, calibración y metrología dimensional</li><li>Tamaño: microempresa (8 empleados)</li></ul></div>
+<div class="card"><h3>Situación legal</h3><p>Sociedad de Responsabilidad Limitada de Capital Variable con tres socios. Inscrita en el SAT y el IMSS. Meta: acreditación ante la EMA. Datos ficticios.</p></div>
+<div class="card"><h3>Ubicación</h3><p>Oficina y laboratorio de patrones en un parque industrial de Querétaro, Qro. Los servicios se hacen en la planta del cliente.</p></div>
+<div class="card"><h3>Logotipo y eslogan</h3><svg width="64" height="64" viewBox="0 0 40 40" role="img" aria-label="Logotipo: carátula de indicador con aguja"><rect width="40" height="40" rx="6" fill="#1f4d3a"/><circle cx="20" cy="20" r="14" fill="none" stroke="#78be20" stroke-width="3" stroke-dasharray="1.5 3.4"/><circle cx="20" cy="20" r="10" fill="none" stroke="#fff" stroke-width="1.5"/><path d="M20 20 L27 12" stroke="#78be20" stroke-width="2.5" stroke-linecap="round"/><circle cx="20" cy="20" r="2.5" fill="#fff"/></svg><p>Carátula de un indicador con aguja, símbolo de la medición. Eslogan: “Tu medición, bajo control.”</p></div>
+<div class="card"><h3>Mercado objetivo</h3><p>Talleres de maquinado, plantas de autopartes, aeroespacial y laboratorios de calidad de Querétaro y Guanajuato que tienen máquinas de medición por coordenadas, brazos, rugosímetros, micrómetros y calibradores.</p></div>
+</div>
+<div class="sec-h"><h2>Análisis del entorno y competencia</h2></div>
+<div class="sc"><table><tr><th>Factor</th><th>Descripción</th><th>Efecto</th></tr>
+<tr><td>Económico</td><td>Crecimiento industrial del Bajío y más proveedores que deben demostrar calidad</td><td>Oportunidad</td></tr>
+<tr><td>Tecnológico</td><td>Equipos de medición de mayor precisión y software de incertidumbre</td><td>Oportunidad</td></tr>
+<tr><td>Legal</td><td>Ley Federal sobre Metrología y Normalización; ISO/IEC 17025 y EMA para acreditar</td><td>Obligación</td></tr>
+<tr><td>Competencia</td><td>Laboratorios acreditados, como On Site Calibration (empresa de referencia), y calibración con el fabricante</td><td>Amenaza</td></tr>
+<tr><td>Ventaja propia</td><td>Servicio en sitio sin parar la producción, precio accesible, atención local</td><td>Fortaleza</td></tr></table></div>
+<div class="sec-h"><h2>Impacto social</h2></div>
+<div class="grid"><div class="card"><h3>A favor</h3><ul><li>Empleos técnicos locales</li><li>Industria con mediciones confiables y menos desperdicio</li><li>Prácticas para estudiantes de ingeniería</li></ul></div>
+<div class="card"><h3>En contra</h3><ul><li>Traslados frecuentes y consumo de combustible</li><li>Riesgos al trabajar en planta ajena</li><li>Costo alto de patrones y de acreditar</li></ul><p>Mitigación: rutas agrupadas, EPP y capacitación de seguridad.</p></div></div>
+</section></template>
+
+<template id="t-planeacion"><section>
+<div class="sec-h"><h2>Planeación</h2></div>
+<div class="card"><h3>Objetivo general</h3><p>Alcanzar 95 % de servicios a tiempo y 98 % de certificados sin correcciones en el primer año, y presentar la solicitud de acreditación EMA al tercer año.</p></div>
+<details open><summary>Principales procedimientos operativos</summary><div><ol><li>Solicitud y cotización</li><li>Programación de visita</li><li>Mantenimiento preventivo y calibración en sitio</li><li>Cálculo de incertidumbre y emisión del certificado</li><li>Entrega y seguimiento</li></ol></div></details>
+<details><summary>Políticas de operación</summary><div><ul><li>Todo patrón tiene certificado vigente y trazable.</li><li>Ningún certificado se emite sin revisión de una segunda persona.</li><li>Se respetan las reglas de seguridad del cliente y se usa EPP.</li><li>La información del cliente es confidencial.</li><li>Contratación sin discriminación (no se piden pruebas de embarazo, VIH ni cartas de no antecedentes penales).</li></ul></div></details>
+<div class="sec-h"><h2>Tres niveles de planeación</h2></div>
+<div class="sc"><table><tr><th>Nivel</th><th>Quién</th><th>Horizonte</th><th>Plan</th></tr>
+<tr><td>Estratégica</td><td>Alta dirección (gerente y socios)</td><td>3 a 5 años</td><td>Acreditación EMA e ISO/IEC 17025; ampliar alcance a equipos de visión y redondez; abrir cobertura en Guanajuato</td></tr>
+<tr><td>Táctica</td><td>Mandos medios (jefe técnico, calidad y ventas)</td><td>1 año</td><td>Presupuesto, calendario anual de calibración de patrones, plan de ventas y de capacitación</td></tr>
+<tr><td>Operativa</td><td>Técnicos y personal de apoyo</td><td>Día a semana</td><td>Rutas semanales, lista de verificación de equipo y de seguridad, hojas de datos</td></tr></table></div>
+</section></template>
+
+<template id="t-organizacion"><section>
+<div class="sec-h"><h2>Organización</h2></div>
+<div class="card"><h3>Organigrama</h3>
+<ul class="org"><li><span>Gerente general</span><ul>
+<li><span>Área técnica</span><ul><li><span>Jefe técnico</span><ul><li><span>Técnicos metrólogos (3)</span></li></ul></li></ul></li>
+<li><span>Calidad</span><ul><li><span>Responsable de calidad y certificados (1)</span></li></ul></li>
+<li><span>Ventas</span><ul><li><span>Ejecutivo comercial (1)</span></li></ul></li>
+<li><span>Administración y capital humano</span><ul><li><span>Auxiliar administrativo (1)</span></li></ul></li></ul></li></ul></div>
+<div class="grid" style="margin-top:14px">
+<div class="card"><h3>Áreas</h3><ul><li><b>Técnica (producción):</b> calibra en sitio y mantiene los patrones.</li><li><b>Ventas:</b> cotiza, programa y da seguimiento.</li><li><b>Capital humano:</b> recluta, capacita y administra al personal.</li></ul></div>
+<div class="card"><h3>Empleos</h3><p>8 directos y cerca de 6 indirectos (laboratorio que calibra los patrones, mantenimiento de la camioneta, contador, proveedores).</p></div>
+<div class="card"><h3>Servicio</h3><p>Calibración y verificación en sitio de máquinas de medición por coordenadas, brazos de medición, rugosímetros, micrómetros, calibradores, comparadores y equipos de redondez, con mantenimiento preventivo previo y certificado de calibración.</p></div>
+<div class="card"><h3>Planta</h3><p>Oficina de 60 m² con laboratorio de patrones de temperatura controlada, almacén de equipo y dos camionetas equipadas para servicio en campo.</p></div>
+</div>
+<div class="sc" style="margin-top:14px"><table><tr><th>Equipo</th><th>Cant.</th><th>Uso</th></tr><tr><td>Juegos de bloques patrón</td><td>2</td><td>Calibrar longitudes y verificar CMM</td></tr><tr><td>Esfera, anillos y tapones patrón</td><td>1 juego</td><td>Verificar CMM y medidores de diámetros</td></tr><tr><td>Patrones de rugosidad</td><td>2</td><td>Calibrar rugosímetros</td></tr><tr><td>Termohigrómetros y nivel</td><td>3</td><td>Controlar condiciones ambientales</td></tr><tr><td>Computadoras y software de incertidumbre</td><td>3</td><td>Cálculo y certificados</td></tr></table></div>
+<div class="sec-h"><h2>Procedimiento del servicio</h2><p>Del cliente al certificado.</p></div>
+<div class="steps" id="fab"></div><div class="out" id="fabout" aria-live="polite"></div>
+</section></template>
+
+<template id="t-direccion"><section>
+<div class="sec-h"><h2>Dirección</h2></div>
+<div class="grid">
+<div class="card"><h3>Currículo del gerente general (ficticio)</h3><p><b>Ing. Mauricio Hernández Ortega</b></p><ul><li>Ingeniería Mecánica, Instituto Tecnológico de Querétaro</li><li>10 años en metrología y calidad en la industria automotriz</li><li>Cursos de ISO/IEC 17025, incertidumbre de medición y CMM</li><li>Socio fundador de ACQ</li></ul></div>
+<div class="card"><h3>Motivación</h3><ul><li>Bono por certificados sin correcciones y clientes satisfechos</li><li>Plan de carrera: auxiliar técnico, técnico, jefe técnico</li><li>Apoyo para cursos y certificaciones</li></ul><p>Basada en Herzberg: factores de higiene (sueldo, seguridad) y motivadores (logro y reconocimiento).</p></div>
+<div class="card"><h3>Comunicación</h3><ul><li>Junta semanal de 15 minutos para planear rutas</li><li>Grupo de mensajería para avisos del servicio</li><li>Tablero de visitas y pendientes</li><li>Buzón de sugerencias</li></ul></div>
+<div class="card"><h3>Liderazgo</h3><p>Estilo participativo. El gerente delega la operación al jefe técnico y se queda con decisiones de inversión, acreditación y clientes clave.</p></div>
+</div></section></template>
+
+<template id="t-control"><section>
+<div class="sec-h"><h2>Control</h2></div>
+<div class="sc"><table><tr><th>Área</th><th>Indicador</th><th>Meta</th></tr><tr><td>Técnica</td><td>Servicios entregados en la fecha comprometida</td><td>≥ 95 %</td></tr><tr><td>Calidad</td><td>Certificados sin correcciones</td><td>≥ 98 %</td></tr><tr><td>Ventas</td><td>Cotizaciones ganadas; clientes que repiten</td><td>≥ 35 %; ≥ 70 %</td></tr><tr><td>Capital humano</td><td>Rotación, ausentismo, horas de capacitación</td><td>≤ 10 %; ≤ 3 %; 40 h/año</td></tr><tr><td>Finanzas</td><td>Margen bruto y flujo de efectivo</td><td>≥ 30 %</td></tr></table></div>
+<div class="grid" style="margin-top:14px">
+<div class="card"><h3>Técnicas cuantitativas</h3><ul><li>Presupuesto y punto de equilibrio</li><li>Indicadores (KPI) y gráficas de control</li><li>Comparación interlaboratorio de resultados</li></ul></div>
+<div class="card"><h3>Técnicas cualitativas</h3><ul><li>Auditorías internas</li><li>Encuesta de satisfacción al cliente</li><li>Observación del técnico en campo</li><li>Diagrama de Ishikawa ante una queja</li></ul></div>
+<div class="card calc"><h3>Calculadora de indicadores</h3>
+<label for="c1">Certificados emitidos</label><input id="c1" type="number" min="0" value="60">
+<label for="c2">Certificados con correcciones</label><input id="c2" type="number" min="0" value="1">
+<label for="c3">Servicios a tiempo / total</label><div style="display:flex;gap:6px"><input id="c3" type="number" min="0" value="19" aria-label="A tiempo"><input id="c4" type="number" min="1" value="20" aria-label="Total"></div>
+<p id="cr" aria-live="polite"></p></div>
+</div></section></template>
+
+<template id="t-capital"><section>
+<div class="sec-h"><h2>Gestión del capital humano</h2></div>
+<div class="grid">
+<div class="card"><h3>Funciones del departamento</h3><ul><li>Planear la plantilla y detectar vacantes</li><li>Reclutar y seleccionar</li><li>Contratar e inducir</li><li>Capacitar y evaluar</li><li>Nómina, IMSS y seguridad e higiene</li></ul></div>
+<div class="card"><h3>Menú de capacitación</h3><ul><li>Metrología básica y vocabulario (16 h)</li><li>ISO/IEC 17025 (24 h)</li><li>Cálculo de incertidumbre (24 h)</li><li>Operación de CMM y brazos de medición (40 h)</li><li>Seguridad en planta del cliente y servicio al cliente (8 h)</li></ul></div>
+</div>
+<div class="sec-h"><h2>Procedimiento de reclutamiento y selección</h2><p>Adaptado del procedimiento ITQ-AD-PO-003 (ISO 9001:2015, 7.2).</p></div>
+<div class="steps" id="rec"></div><div class="out" id="recout" aria-live="polite"></div>
+<div class="sec-h"><h2>Puestos y perfiles</h2></div>
+<div class="sc"><table><tr><th>Puesto</th><th>Descripción</th><th>Perfil</th></tr>
+<tr><td>Gerente general</td><td>Dirige, decide inversiones y representa a la empresa</td><td>Ing. mecánico o industrial, 8+ años en metrología, liderazgo</td></tr>
+<tr><td>Jefe técnico</td><td>Programa y supervisa calibraciones y patrones</td><td>Ingeniero, 5 años en metrología dimensional, ISO/IEC 17025</td></tr>
+<tr><td>Técnico metrólogo</td><td>Calibra en sitio y registra datos</td><td>TSU o ingeniero, medición dimensional, CMM, licencia de manejo</td></tr>
+<tr><td>Responsable de calidad</td><td>Revisa y emite certificados; lleva auditorías</td><td>Ingeniero, ISO 17025 e incertidumbre, atención al detalle</td></tr>
+<tr><td>Ejecutivo comercial</td><td>Cotiza, vende y da seguimiento</td><td>Ingeniería o administración, conocimiento básico de metrología</td></tr>
+<tr><td>Auxiliar administrativo</td><td>Nómina, compras, archivo y apoyo a RH</td><td>Carrera técnica o licenciatura, Excel, organización</td></tr></table></div>
+<div class="sec-h"><h2>Ejemplo de vacante</h2></div>
+<div class="card"><h3>Técnico metrólogo de campo</h3>
+<p><b>Empresa:</b> ACQ (ficticia) · <b>Lugar:</b> Querétaro, Qro., con visitas a plantas de la región · <b>Contratación:</b> indeterminada, con prestaciones de ley</p>
+<ul><li>Calibrar y verificar equipos de medición dimensional en las instalaciones del cliente.</li><li>Registrar datos, condiciones ambientales y apoyar el cálculo de incertidumbre.</li><li>Mantener y cuidar los patrones y el equipo de servicio.</li></ul>
+<p><b>Requisitos:</b> TSU o ingeniería en áreas mecánicas; 2 años en metrología o inspección; conocimientos de CMM y lectura de planos; disponibilidad para viajar. <b>Documentos:</b> CV, identificación y comprobante de estudios.</p>
+<p><i>No se solicitan pruebas de embarazo, VIH ni carta de no antecedentes penales.</i></p>
+<button class="btn" id="vbtn">Simular postulación</button><p id="vout" aria-live="polite"></p></div>
+</section></template>
+
+<template id="t-referencias"><section>
+<div class="sec-h"><h2>Referencias consultadas</h2></div>
+<div class="card"><ul>
+<li>On Site Calibration, S.A. de C.V. Sitio web de la empresa (empresa de referencia: servicios, valores y acreditación EMA).</li>
+<li>Instituto Tecnológico de Querétaro (2017). <i>Procedimiento para el reclutamiento y selección de personal</i>, ITQ-AD-PO-003, rev. 1. Tecnológico Nacional de México.</li>
+<li>Ley Federal del Trabajo. Reglamentos interiores de trabajo del personal docente y no docente de los Institutos Tecnológicos.</li>
+<li>Ley Federal sobre Metrología y Normalización.</li>
+<li>ISO/IEC 17025:2017 Requisitos generales para la competencia de los laboratorios de ensayo y calibración. ISO 9001:2015.</li>
+<li>Koontz, H., Weihrich, H. y Cannice, M. <i>Administración: una perspectiva global, empresarial y de innovación</i>. McGraw-Hill.</li>
+<li>Chiavenato, I. <i>Administración de recursos humanos</i>. McGraw-Hill.</li></ul></div>
+</section></template>
+
+<script>
+var V=[["inicio","Inicio"],["generalidades","Generalidades"],["planeacion","Planeación"],["organizacion","Organización"],["direccion","Dirección"],["control","Control"],["capital","Capital humano"],["referencias","Referencias"]];
+var nav=document.getElementById("nav"),main=document.getElementById("main");
+V.forEach(function(v){var b=document.createElement("button");b.textContent=v[1];b.dataset.v=v[0];b.onclick=function(){go(v[0])};nav.appendChild(b)});
+var FAB=[["1 Solicitud","El cliente pide el servicio y se registran equipos, marca, intervalo y ubicación."],["2 Cotización","Se envía cotización y se acuerda fecha, alcance y condiciones."],["3 Programación","Se arma la ruta, se revisan patrones vigentes y se confirma acceso a la planta."],["4 Mantenimiento","Antes de calibrar se limpia, revisa y ajusta el equipo."],["5 Calibración","Se mide con patrones trazables y se registran las condiciones ambientales."],["6 Incertidumbre","Se calculan resultados e incertidumbre y se redacta el certificado."],["7 Revisión","Calidad revisa el certificado antes de emitirlo."],["8 Entrega","Se envía el certificado y se agenda la siguiente calibración."]];
+var REC=[["1 Vacante","El área técnica reporta la vacante por escrito a la gerencia."],["2 Convocatoria","La gerencia autoriza y publica la convocatoria en redes, bolsas de trabajo y escuelas técnicas."],["3 Recepción","Capital humano recibe CV y documentos y verifica los requisitos."],["4 Revisión","El comité (gerente, jefe técnico y RH) elige a quienes presentarán evaluación."],["5 Examen","Prueba teórica y práctica de medición elaborada por el jefe técnico."],["6 Entrevista","Entrevista con el jefe inmediato a quienes aprobaron."],["7 Dictamen","El comité elige a la mejor persona candidata y emite dictamen."],["8 Notificación","Se informa por escrito el resultado a cada candidato."],["9 Contratación","Se integra expediente, contrato, alta en IMSS e inducción."]];
+function steps(id,out,data){var c=document.getElementById(id),o=document.getElementById(out);data.forEach(function(d,i){var b=document.createElement("button");b.textContent=d[0];b.setAttribute("aria-pressed","false");b.onclick=function(){c.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed","false")});b.setAttribute("aria-pressed","true");o.innerHTML="<b>"+d[0]+"</b><br>"+d[1]};c.appendChild(b);if(i==0)b.click()})}
+function wire(v){
+ main.querySelectorAll("[data-go]").forEach(function(b){b.onclick=function(){go(b.dataset.go)}});
+ if(v=="organizacion")steps("fab","fabout",FAB);
+ if(v=="capital"){steps("rec","recout",REC);document.getElementById("vbtn").onclick=function(){document.getElementById("vout").textContent="Postulación simulada recibida. En este ejercicio no se envía ni guarda ningún dato."}}
+ if(v=="control"){var f=function(){var a=+c1.value,r=+c2.value,x=+c3.value,t=+c4.value;document.getElementById("cr").innerHTML="Certificados sin correcciones: <span class=big>"+(a?((a-r)/a*100).toFixed(1):0)+" %</span> (meta ≥ 98 %)<br>Servicios a tiempo: <span class=big>"+(t?(x/t*100).toFixed(0):0)+" %</span> (meta ≥ 95 %)"};["c1","c2","c3","c4"].forEach(function(i){document.getElementById(i).oninput=f});f()}
+}
+function go(v){if(!V.some(function(x){return x[0]==v}))v="inicio";
+ main.innerHTML="";var s=document.createElement("div");s.className="view";s.appendChild(document.getElementById("t-"+v).content.cloneNode(true));main.appendChild(s);
+ nav.querySelectorAll("button").forEach(function(b){b.setAttribute("aria-current",b.dataset.v==v)});
+ wire(v);try{history.replaceState(null,"","#"+v)}catch(e){}window.scrollTo(0,0)}
+window.addEventListener("hashchange",function(){go(location.hash.slice(1))});
+go(location.hash.slice(1)||"inicio");
+</script>
+</body></html>
